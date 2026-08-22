@@ -1,0 +1,3 @@
+This is a learning process.
+We learn git commands how to use it in real projects.
+End of line
